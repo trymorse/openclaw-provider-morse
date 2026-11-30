@@ -1,6 +1,6 @@
 {
   "name": "@trymorse/openclaw-provider",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Morse private inference provider plugin for OpenClaw.",
   "license": "MIT",
   "type": "module",
